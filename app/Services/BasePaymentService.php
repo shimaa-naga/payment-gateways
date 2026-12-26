@@ -16,7 +16,13 @@ class BasePaymentService
     {
         try {
             //type ? json || form_params
+            /** work it at production
             $response = Http::withHeaders($this->header)->send($method, $this->base_url . $url, [
+                $type => $data
+            ]);
+             * work with ssl certificate => use withoutVerifying() to skip ssl
+             **/
+            $response = Http::withHeaders($this->header)->withoutVerifying()->send($method, $this->base_url . $url, [
                 $type => $data
             ]);
             return response()->json([

@@ -8,5 +8,9 @@ Route::get('/', function () {
 });
 
 
+Route::get('/test', function (){
+    echo 'helo';
+});
+
 Route::get('/payment-success', [PaymentController::class, 'success'])->name('payment.success');
 Route::get('/payment-failed', [PaymentController::class, 'failed'])->name('payment.failed');
