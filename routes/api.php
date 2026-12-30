@@ -11,3 +11,12 @@ Route::get('/user', function (Request $request) {
 
 Route::post('/payment/process', [PaymentController::class, 'paymentProcess']);
 Route::match(['GET','POST'],'/payment/callback', [PaymentController::class, 'callBack']);
+
+
+
+
+//use App\Http\Controllers\MyFatoorahController;
+//Route::post('/payment/invoice', [MyFatoorahController::class, 'createInvoice']);
+//Route::get('/payment/callback', [MyFatoorahController::class, 'callback'])->name('myfatoorah.callback');
+//Route::get('/payment/error', [MyFatoorahController::class, 'error'])->name('myfatoorah.error');
+////

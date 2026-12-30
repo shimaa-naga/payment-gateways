@@ -8,9 +8,10 @@ Route::get('/', function () {
 });
 
 
-Route::get('/test', function (){
-    echo 'helo';
+Route::get('/checkout', function () {
+    return view('checkout_form');
 });
+Route::post('/payment/checkout', [PaymentController::class, 'paymentProcess'])->name('payment.process');
 
 Route::get('/payment-success', [PaymentController::class, 'success'])->name('payment.success');
 Route::get('/payment-failed', [PaymentController::class, 'failed'])->name('payment.failed');

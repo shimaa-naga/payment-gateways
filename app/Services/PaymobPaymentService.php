@@ -44,10 +44,9 @@ class PaymobPaymentService extends BasePaymentService implements PaymentGatewayI
         $data['integrations'] = $this->integrations_id;
 
         $response = $this->buildRequest('POST', '/api/ecommerce/orders', $data);
+
         //handel payment response data and return it
         if ($response->getData(true)['success']) {
-
-
             return ['success' => true, 'url' => $response->getData(true)['data']['url']];
         }
 

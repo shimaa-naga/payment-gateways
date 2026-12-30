@@ -16,11 +16,18 @@ class PaymentController extends Controller
     }
 
 
-
     public function paymentProcess(Request $request)
     {
+//        dd(request('gateway_type'));
+//        return $this->paymentGateway->sendPayment($request);
 
-        return $this->paymentGateway->sendPayment($request);
+        $response = $this->paymentGateway->sendPayment($request);
+;
+        if($request->is('api/*')){
+            return response()->json($response, 200);
+        }
+
+        return redirect($response['url']);
     }
 
 
@@ -28,12 +35,10 @@ class PaymentController extends Controller
     {
         $response = $this->paymentGateway->callBack($request);
         if ($response) {
-
             return redirect()->route('payment.success');
         }
         return redirect()->route('payment.failed');
     }
-
 
 
     public function success()
