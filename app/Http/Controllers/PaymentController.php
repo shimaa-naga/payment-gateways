@@ -33,6 +33,7 @@ class PaymentController extends Controller
 
     public function callBack(Request $request): \Illuminate\Http\RedirectResponse
     {
+        //dd($request->all());
         $response = $this->paymentGateway->callBack($request);
         if ($response) {
             return redirect()->route('payment.success');

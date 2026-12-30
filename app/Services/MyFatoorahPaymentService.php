@@ -51,12 +51,8 @@ class MyFatoorahPaymentService extends BasePaymentService implements PaymentGate
             'myfatoorah_response_status'=>$response_data
         ]));
 
-        if($response_data['data']['Data']['InvoiceStatus']==='Paid'){
+        return ($response_data['data']['Data']['InvoiceStatus'] ?? null) === 'Paid';
 
-            return true;
-        }
-
-        return false ;
     }
 
 }
