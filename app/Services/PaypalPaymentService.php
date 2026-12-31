@@ -17,7 +17,7 @@ class PaypalPaymentService extends BasePaymentService implements PaymentGatewayI
     {
         //test base_url
         $this->base_url = env("PAYPAL_BASE_URL");
-        $this->client_id = env("PAYBAL_CLIENT_ID");
+        $this->client_id = env("PAYPAL_CLIENT_ID");
         $this->client_secret = env("PAYPAL_CLIENT_SECRET");
         $this->header=[
             "Accept" => "application/json",
@@ -28,12 +28,12 @@ class PaypalPaymentService extends BasePaymentService implements PaymentGatewayI
 
     public function sendPayment(Request $request): array
     {
+
         $data=$this->formatData($request);
         $response = $this->buildRequest("POST", "/v2/checkout/orders", $data);
         //handel payment response data and return it
         if ($response->getData(true)['success']){
-
-            return ['success' => true,'url'=>$response->getData(true)['data']['links'][1]['href']];
+          return ['success' => true,'url'=>$response->getData(true)['data']['links'][1]['href'] ?? null ];
         }
         return ['success' => false,'url'=>route('payment.failed')];
 
@@ -48,12 +48,10 @@ class PaypalPaymentService extends BasePaymentService implements PaymentGatewayI
             'callback_response'=>$request->all(),
             'capture_response'=>$response
         ]));
-        if($response->getData(true)['success']&& $response->getData(true)['data']['status']==='COMPLETED' ){
 
-            return true;
-        }
-        return false;
+        return ($response->getData(true)['success']?? null && $response->getData(true)['data']['status']?? null==='COMPLETED');
     }
+
 
     public function formatData($request): array
     {

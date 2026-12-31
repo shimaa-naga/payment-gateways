@@ -22,7 +22,7 @@ class PaymentController extends Controller
 //        return $this->paymentGateway->sendPayment($request);
 
         $response = $this->paymentGateway->sendPayment($request);
-;
+
         if($request->is('api/*')){
             return response()->json($response, 200);
         }
@@ -33,7 +33,6 @@ class PaymentController extends Controller
 
     public function callBack(Request $request): \Illuminate\Http\RedirectResponse
     {
-        //dd($request->all());
         $response = $this->paymentGateway->callBack($request);
         if ($response) {
             return redirect()->route('payment.success');

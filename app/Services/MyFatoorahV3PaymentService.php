@@ -45,6 +45,9 @@ class MyFatoorahV3PaymentService extends BasePaymentService implements PaymentGa
     public function callBack(Request $request): bool
     {
         $paymentId= $request->input('paymentId');
+        if (!$paymentId || !ctype_alnum($paymentId)) {
+            return false;
+        }
         $response=$this->buildRequest('GET', "/v3/payments/{$paymentId}");
         $response_data=$response->getData(true);
 

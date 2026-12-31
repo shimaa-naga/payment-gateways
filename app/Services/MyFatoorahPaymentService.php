@@ -39,9 +39,13 @@ class MyFatoorahPaymentService extends BasePaymentService implements PaymentGate
 
     public function callBack(Request $request): bool
     {
+        $paymentId= $request->input('paymentId');
+        if (!$paymentId || !ctype_alnum($paymentId)) {
+            return false;
+        }
         $data=[
             'KeyType' => 'paymentId',
-            'Key' => $request->input('paymentId'),
+            'Key' => $paymentId,
         ];
         $response=$this->buildRequest('POST', '/v2/GetPaymentStatus', $data);
         $response_data=$response->getData(true);
