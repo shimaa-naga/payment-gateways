@@ -1,0 +1,128 @@
+{
+    "callback_response": {
+        "token": "81K3932332155873F",
+        "PayerID": "SSUZBRNFTM3TL"
+    },
+    "capture_response": {
+        "headers": {},
+        "original": {
+            "success": true,
+            "status": 201,
+            "data": {
+                "id": "81K3932332155873F",
+                "status": "COMPLETED",
+                "payment_source": {
+                    "paypal": {
+                        "email_address": "sb-9mje654931366@personal.example.com",
+                        "account_id": "SSUZBRNFTM3TL",
+                        "account_status": "VERIFIED",
+                        "name": {
+                            "given_name": "John",
+                            "surname": "Doe"
+                        },
+                        "address": {
+                            "country_code": "EG"
+                        }
+                    }
+                },
+                "purchase_units": [
+                    {
+                        "reference_id": "default",
+                        "shipping": {
+                            "name": {
+                                "full_name": "John Doe"
+                            },
+                            "address": {
+                                "address_line_1": "Free Trade Zone",
+                                "admin_area_2": "Cairo",
+                                "postal_code": "20",
+                                "country_code": "EG"
+                            }
+                        },
+                        "payments": {
+                            "captures": [
+                                {
+                                    "id": "09992502VD9040224",
+                                    "status": "COMPLETED",
+                                    "amount": {
+                                        "currency_code": "USD",
+                                        "value": "1.00"
+                                    },
+                                    "final_capture": true,
+                                    "seller_protection": {
+                                        "status": "ELIGIBLE",
+                                        "dispute_categories": [
+                                            "ITEM_NOT_RECEIVED",
+                                            "UNAUTHORIZED_TRANSACTION"
+                                        ]
+                                    },
+                                    "seller_receivable_breakdown": {
+                                        "gross_amount": {
+                                            "currency_code": "USD",
+                                            "value": "1.00"
+                                        },
+                                        "paypal_fee": {
+                                            "currency_code": "USD",
+                                            "value": "0.33"
+                                        },
+                                        "net_amount": {
+                                            "currency_code": "USD",
+                                            "value": "0.67"
+                                        },
+                                        "receivable_amount": {
+                                            "currency_code": "EUR",
+                                            "value": "0.58"
+                                        },
+                                        "exchange_rate": {
+                                            "source_currency": "USD",
+                                            "target_currency": "EUR",
+                                            "value": "0.866445367125"
+                                        }
+                                    },
+                                    "links": [
+                                        {
+                                            "href": "https:\/\/api.sandbox.paypal.com\/v2\/payments\/captures\/09992502VD9040224",
+                                            "rel": "self",
+                                            "method": "GET"
+                                        },
+                                        {
+                                            "href": "https:\/\/api.sandbox.paypal.com\/v2\/payments\/captures\/09992502VD9040224\/refund",
+                                            "rel": "refund",
+                                            "method": "POST"
+                                        },
+                                        {
+                                            "href": "https:\/\/api.sandbox.paypal.com\/v2\/checkout\/orders\/81K3932332155873F",
+                                            "rel": "up",
+                                            "method": "GET"
+                                        }
+                                    ],
+                                    "create_time": "2026-12-31T12:18:15Z",
+                                    "update_time": "2026-12-31T12:18:15Z"
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "payer": {
+                    "name": {
+                        "given_name": "John",
+                        "surname": "Doe"
+                    },
+                    "email_address": "sb-9mje654931366@personal.example.com",
+                    "payer_id": "SSUZBRNFTM3TL",
+                    "address": {
+                        "country_code": "EG"
+                    }
+                },
+                "links": [
+                    {
+                        "href": "https:\/\/api.sandbox.paypal.com\/v2\/checkout\/orders\/81K3932332155873F",
+                        "rel": "self",
+                        "method": "GET"
+                    }
+                ]
+            }
+        },
+        "exception": null
+    }
+}

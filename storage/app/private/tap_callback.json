@@ -1,0 +1,186 @@
+{
+    "request_response": {
+        "gateway_type": null,
+        "tap_id": "chg_TS04A3520270939r4Q40201626"
+    },
+    "capture_response": {
+        "headers": {},
+        "original": {
+            "success": true,
+            "status": 200,
+            "data": {
+                "id": "chg_TS04A3520270939r4Q40201626",
+                "object": "charge",
+                "live_mode": false,
+                "customer_initiated": true,
+                "api_version": "V2",
+                "method": "GET",
+                "status": "CAPTURED",
+                "amount": 1,
+                "currency": "EGP",
+                "threeDSecure": true,
+                "card_threeDSecure": true,
+                "save_card": false,
+                "product": "GOSELL",
+                "description": "",
+                "order": {
+                    "id": "ord_iT7b47279398F3f2DI1b160"
+                },
+                "transaction": {
+                    "authorization_id": "270954",
+                    "timezone": "UTC+03:00",
+                    "created": "1798882775627",
+                    "expiry": {
+                        "period": 30,
+                        "type": "MINUTE"
+                    },
+                    "asynchronous": false,
+                    "amount": 1,
+                    "currency": "EGP",
+                    "date": {
+                        "created": 1798882775627,
+                        "completed": 1798882869077,
+                        "transaction": 1798882775627
+                    }
+                },
+                "reference": {
+                    "track": "tck_TS01A3520270939p9K20201640",
+                    "payment": "35022709390164090764",
+                    "acquirer": "700209270954",
+                    "gateway": "123456789"
+                },
+                "response": {
+                    "code": "000",
+                    "message": "Captured"
+                },
+                "card_security": {
+                    "code": "M",
+                    "message": "MATCH"
+                },
+                "security": {
+                    "threeDSecure": {
+                        "id": "auth_payer_sba5C54279404tCh2El0m825",
+                        "status": "Y"
+                    }
+                },
+                "acquirer": {
+                    "response": {
+                        "code": "00",
+                        "message": "Approved"
+                    }
+                },
+                "gateway": {
+                    "response": {
+                        "code": "0",
+                        "message": "APPROVED"
+                    }
+                },
+                "card": {
+                    "object": "card",
+                    "first_six": "512345",
+                    "first_eight": "51234500",
+                    "scheme": "MASTERCARD",
+                    "brand": "MASTERCARD",
+                    "last_four": "0008",
+                    "name": "TEST",
+                    "expiry": {
+                        "month": "01",
+                        "year": "39"
+                    }
+                },
+                "receipt": {
+                    "id": "203502270939014978",
+                    "email": true,
+                    "sms": true
+                },
+                "customer": {
+                    "id": "cus_TS03A0720270941Lw9m0201097",
+                    "first_name": "test",
+                    "email": "test@test.com"
+                },
+                "merchant": {
+                    "country": "SA",
+                    "currency": "KWD",
+                    "id": "599424"
+                },
+                "source": {
+                    "object": "token",
+                    "type": "CARD_NOT_PRESENT",
+                    "payment_type": "DEBIT",
+                    "channel": "INTERNET",
+                    "id": "tok_TS59A5427940GXR92um0s250",
+                    "on_file": false,
+                    "payment_method": "MASTERCARD"
+                },
+                "redirect": {
+                    "status": "SUCCESS",
+                    "url": "http:\/\/127.0.0.1:8000\/api\/payment\/callback?gateway_type="
+                },
+                "authentication": {
+                    "version": "3DS2",
+                    "acsEci": "02",
+                    "authentication_token": "kHyn+7YFi1EUAREAAAAvNUe6Hv8=",
+                    "transaction_id": "c9570e41-d30e-42b0-b10a-5e5bd913a422",
+                    "paRes_status": "Y",
+                    "protocol_version": "2.2.0",
+                    "transaction_status": "Y",
+                    "ds_transaction_id": "c9570e41-d30e-42b0-b10a-5e5bd913a422",
+                    "threeds_server_transaction_id": "092732dd-f3cb-4137-ab9a-b249bae57eff",
+                    "threeDSecure": {
+                        "acs_eci": "02",
+                        "authentication_token": "kHyn+7YFi1EUAREAAAAvNUe6Hv8=",
+                        "transaction_id": "c9570e41-d30e-42b0-b10a-5e5bd913a422",
+                        "version": "3DS2",
+                        "acs_trans_id": "da2b50a2-c09c-4de6-8077-fb3a61e6f7ef",
+                        "message_version": "2.2.0",
+                        "trans_status": "Y",
+                        "mode": "C",
+                        "status": "AUTHENTICATED"
+                    },
+                    "mode": "C",
+                    "acs_transaction_id": "da2b50a2-c09c-4de6-8077-fb3a61e6f7ef",
+                    "provider": "MPGS",
+                    "ds_reference_id": "MC_DS_SANDBOX",
+                    "acs_reference_id": "MPGS_ACS_SANDBOX",
+                    "authentication_scheme": "MASTERCARD",
+                    "id": "auth_payer_sba5C54279404tCh2El0m825",
+                    "status": "AUTHENTICATED"
+                },
+                "activities": [
+                    {
+                        "id": "activity_TS03A0820270941t9RT0201347",
+                        "object": "activity",
+                        "created": 1798882775627,
+                        "status": "INITIATED",
+                        "currency": "EGP",
+                        "amount": 1,
+                        "remarks": "charge - created",
+                        "txn_id": "chg_TS04A3520270939r4Q40201626"
+                    },
+                    {
+                        "id": "activity_TS06A0920270941Kb120201077",
+                        "object": "activity",
+                        "created": 1798882869077,
+                        "status": "CAPTURED",
+                        "currency": "EGP",
+                        "amount": 1,
+                        "remarks": "charge - captured",
+                        "txn_id": "chg_TS04A3520270939r4Q40201626"
+                    }
+                ],
+                "auto_reversed": false,
+                "device": [],
+                "intent": {
+                    "id": "intent_TSsGMB3527939Ejfb2Xg0u748"
+                },
+                "protect": {
+                    "id": "protect_TS060820270941t9Y40201329",
+                    "is_in_exclusion_list": true,
+                    "status": "SCREENED"
+                },
+                "initiator": "CUSTOMER"
+            }
+        },
+        "exception": null
+    }
+}
