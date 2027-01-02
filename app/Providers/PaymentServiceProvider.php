@@ -35,11 +35,12 @@ class PaymentServiceProvider extends ServiceProvider
         //if you have multi payment gateways and want to use one of them you shoud send the pramater with data
         $this->app->singleton(PaymentGatewayInterface::class, function ($app) {
 
-            $gatewayType = request('gateway_type', 'geidea');
+            $gatewayType = request('gateway_type', 'tap');
 
             return match ($gatewayType) {
                 'paymob' => $app->make(PaymobPaymentService::class),
                 'paypal' => $app->make(PaypalPaymentService::class),
+                'tap' => $app->make(TapPaymentService::class),
                 'moyasar' => $app->make(MoyasarPaymentService::class),
                 'stripe' => $app->make(StripePaymentService::class),
                 'geidea' => $app->make(GeideaPaymentService::class),
