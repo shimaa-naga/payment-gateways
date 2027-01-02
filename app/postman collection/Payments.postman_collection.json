@@ -1,0 +1,1098 @@
+{
+  "info": {
+    "_postman_id": "f0c88696-d1db-4188-aac3-76950fdc8551",
+    "name": "Payments",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "13080935",
+    "_collection_link": "https://go.postman.co/collection/13080935-f0c88696-d1db-4188-aac3-76950fdc8551?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "My Fatoorah",
+      "item": [
+        {
+          "name": "payment-process",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{ \r\n    \"InvoiceValue\": 50,\r\n    \"DisplayCurrencyIso\": \"EGP\",\r\n    \"CustomerName\": \"mostafa\",\r\n    \"CustomerEmail\": \"gad993813@gmail.com\",\r\n    \"gateway_type\": \"myfatoorah\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/payment/process",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "payment",
+                "process"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "payment-process",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{ \r\n    \"InvoiceValue\": 50,\r\n    \"DisplayCurrencyIso\": \"EGP\",\r\n    \"CustomerName\": \"mostafa\",\r\n    \"CustomerEmail\": \"gad993813@gmail.com\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{url}}/api/payment/process",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "payment",
+                    "process"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Date",
+                  "value": "Wed, 13 Nov 2024 14:28:02 GMT"
+                },
+                {
+                  "key": "Date",
+                  "value": "Wed, 13 Nov 2024 14:28:02 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"url\": \"https://demo.MyFatoorah.com/KWT/ie/01072465752742-7399420d\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "myfatoorah-version3",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"Order\": {\r\n    \"Amount\": 10,\r\n    \"ExternalIdentifier\": \"ORD-1003\"\r\n  },\r\n  \"Customer\": {\r\n    \"Name\": \"Ahmed Ali\",\r\n    \"Email\": \"ahmed@example.com\",\r\n    \"Mobile\": { \"CountryCode\": \"+20\", \"Number\": \"1012345678\" }\r\n  },\r\n  \"gateway_type\": \"myfatoorahv3\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/payment/process",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "payment",
+                "process"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "myfatoorah-version3",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"Order\": {\r\n    \"Amount\": 10,\r\n    \"ExternalIdentifier\": \"ORD-1003\"\r\n  },\r\n  \"Customer\": {\r\n    \"Name\": \"Ahmed Ali\",\r\n    \"Email\": \"ahmed@example.com\",\r\n    \"Mobile\": { \"CountryCode\": \"+20\", \"Number\": \"1012345678\" }\r\n  },\r\n  \"gateway_type\": \"myfatoorahv3\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{url}}/api/payment/process",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "payment",
+                    "process"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.4.28"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Wed, 30 Dec 2026 09:00:05 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"success\": true,\n  \"url\": \"https://demo.MyFatoorah.com/KWT/ie/01072754836642-2c315a9a\"\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AlRajhi",
+      "item": [
+        {
+          "name": "Al Rajhi",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "amount",
+                  "value": "100",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{url}}/api/payment/process",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "payment",
+                "process"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Multi-Payment",
+      "item": [
+        {
+          "name": "payment process",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "\r\n{\r\n\"amount\": \"400\",\r\n\"currency\": \"EGP\",\r\n\"first_name\": \"Test\",\r\n\"last_name\": \"Account\",\r\n\"phone_number\": \"01010101010\",\r\n\"email\": \"test@account.com\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/payment/process?gateway_type=paymob",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "payment",
+                "process"
+              ],
+              "query": [
+                {
+                  "key": "gateway_type",
+                  "value": "paymob"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "payment process",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "\r\n{\r\n\"amount\": \"400\",\r\n\"currency\": \"EGP\",\r\n\"first_name\": \"Test\",\r\n\"last_name\": \"Account\",\r\n\"phone_number\": \"01010101010\",\r\n\"email\": \"test@account.com\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{url}}/api/payment/process?gateway_type=paymob",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "payment",
+                    "process"
+                  ],
+                  "query": [
+                    {
+                      "key": "gateway_type",
+                      "value": "paymob"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 03 May 2025 11:14:30 GMT"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 03 May 2025 11:14:30 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"url\": \"https://accept.paymob.com/standalone/?ref=i_LRR2azZhWEo1djZHNUtKK0ZKUGxmTWtUUT09X0hsLzFScC9lejl5VDEyNkl4OGlhRlE9PQ\"\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stripe",
+      "item": [
+        {
+          "name": "payment-process",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"amount\":100,\r\n    \"currency\":\"USD\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/payment/process",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "payment",
+                "process"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "payment-process",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"amount\":100,\r\n    \"currency\":\"USD\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{url}}/api/payment/process",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "payment",
+                    "process"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 04 Nov 2024 15:06:50 GMT"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 04 Nov 2024 15:06:50 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"url\": \"https://checkout.stripe.com/c/pay/cs_test_a1ZE3vJPCLfUA6jLi00TS8sDEeOTMHi2kO6X8MUtrjiZFEneEUitFjL5jd#fidkdWxOYHwnPyd1blpxYHZxWjA0VE1KXWFXVVdsNDM1f3BJdD1kTVY0aUtOdGp8cGlOb1FUMUx2cGtJcjJVQGl2TGJ%2FdDFGfHUwdnU0PUBzbzd9cEBydE9vTm5iYjRfQ11tUGNcTElOYGpENTVrS0ldX3xxfycpJ2N3amhWYHdzYHcnP3F3cGApJ2lkfGpwcVF8dWAnPyd2bGtiaWBabHFgaCcpJ2BrZGdpYFVpZGZgbWppYWB3dic%2FcXdwYHgl\"\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Moyasar",
+      "item": [
+        {
+          "name": "payment-process",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"amount\":100,\r\n    \"currency\":\"SAR\",\r\n    \"description\":\"order1\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/payment/process",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "payment",
+                "process"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "payment-process",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"amount\":100,\r\n    \"currency\":\"SAR\",\r\n    \"description\":\"order1\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{url}}/api/payment/process",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "payment",
+                    "process"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.4.28"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 31 Dec 2026 16:34:49 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"success\": true,\n  \"url\": \"https://checkout.moyasar.com/invoices/57a89995-f568-43cb-a9ff-8c7e16f0fffd?lang=en\"\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Paypal",
+      "item": [
+        {
+          "name": "payment-process",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\"amount\":{\r\n\"currency_code\":\"USD\",\r\n\"value\": \"1\"   \r\n }              \r\n}"
+            },
+            "url": {
+              "raw": "{{url}}/api/payment/process",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "payment",
+                "process"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "payment-process",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n\"amount\":{\r\n\"currency_code\":\"USD\",\r\n\"value\": \"1\"   \r\n }              \r\n}"
+                },
+                "url": {
+                  "raw": "{{url}}/api/payment/process",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "payment",
+                    "process"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 02 Nov 2024 14:34:05 GMT"
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 02 Nov 2024 14:34:05 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"url\": \"https://www.sandbox.paypal.com/checkoutnow?token=1CM850267E987263N\"\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tap",
+      "item": [
+        {
+          "name": "payment-process",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\"amount\":1,\r\n\"currency\":\"EGP\",\r\n\"customer\":{\r\n    \"first_name\":\"test\",\r\n    \"email\":\"test@test.com\"\r\n    }\r\n }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/payment/process",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "payment",
+                "process"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "payment-process",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "type": "text",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n\"amount\":1,\r\n\"currency\":\"EGP\",\r\n\"customer\":{\r\n    \"first_name\":\"test\",\r\n    \"email\":\"test@test.com\"\r\n    }\r\n }",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{url}}/api/payment/process",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "payment",
+                    "process"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Date",
+                  "value": "Tue, 29 Oct 2024 15:47:41 GMT"
+                },
+                {
+                  "key": "Date",
+                  "value": "Tue, 29 Oct 2024 15:47:41 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.2.0"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"url\": \"https://checkout.tap.company/?mode=page&themeMode=&language=en&token={{json_web_token_00sd}}\"\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Paymob",
+      "item": [
+        {
+          "name": "payment-process",
+          "protocolProfileBehavior": {
+            "disableCookies": false,
+            "followRedirects": true,
+            "maxResponseSize": 52428800,
+            "protocolVersion": "auto",
+            "strictSSL": false
+          },
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "\r\n{\r\n  \"amount_cents\": \"5000\",\r\n  \"currency\": \"EGP\",\r\n   \"shipping_data\":{\r\n    \"first_name\": \"Test\",\r\n    \"last_name\": \"Account\",\r\n    \"phone_number\": \"01010101010\",\r\n    \"email\": \"test@account.com\"\r\n  }\r\n\r\n}\r\n\r\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/payment/process",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "payment",
+                "process"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "payment-process",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "\r\n{\r\n  \"amount_cents\": \"5000\",\r\n  \"currency\": \"EGP\",\r\n   \"shipping_data\":{\r\n    \"first_name\": \"Test\",\r\n    \"last_name\": \"Account\",\r\n    \"phone_number\": \"01010101010\",\r\n    \"email\": \"test@account.com\"\r\n  }\r\n\r\n}\r\n\r\n",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{url}}/api/payment/process",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "payment",
+                    "process"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.4.28"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Mon, 28 Dec 2026 07:59:21 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"success\": true,\n  \"url\": \"https://accept.paymob.com/standalone/?ref=i_LRR2MDdlbUd5NlRjamQ3ZmgzRWhreWg1dz09X3pJdjFzNXUwa3pnQlZpbzRLQVBUMEE9PQ\"\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Geidea",
+      "item": [
+        {
+          "name": "payment-process",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"amount\": 20,\r\n    \"currency\": \"EGP\",\r\n    \"customer\": {\r\n        \"name\": \"Kiran\",\r\n        \"email\": \"testmail@geidea.com\",\r\n        \"phoneCountryCode\": \"+20\",\r\n        \"phoneNumber\": \"1012345678\"\r\n    },\r\n    \"eInvoiceDetails\": {\r\n        \"subtotal\": 20,\r\n        \"grandTotal\": 20,\r\n        \"extraChargesType\": \"Amount\",\r\n        \"invoiceDiscountType\": \"Amount\",\r\n        \"eInvoiceItems\": [\r\n            {\r\n                \"description\": \"Test item\",\r\n                \"price\": 10,\r\n                \"quantity\": 2,\r\n                \"total\": 20\r\n            }\r\n        ]\r\n    },\r\n    \"language\": \"EN\"\r\n}\r\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/payment/process",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "payment",
+                "process"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "payment-process",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "content-type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"amount\": 20,\r\n    \"currency\": \"EGP\",\r\n    \"customer\": {\r\n        \"name\": \"Kiran\",\r\n        \"email\": \"testmail@geidea.com\",\r\n        \"phoneCountryCode\": \"+20\",\r\n        \"phoneNumber\": \"1012345678\"\r\n    },\r\n    \"eInvoiceDetails\": {\r\n        \"subtotal\": 20,\r\n        \"grandTotal\": 20,\r\n        \"extraChargesType\": \"Amount\",\r\n        \"invoiceDiscountType\": \"Amount\",\r\n        \"eInvoiceItems\": [\r\n            {\r\n                \"description\": \"Test item\",\r\n                \"price\": 10,\r\n                \"quantity\": 2,\r\n                \"total\": 20\r\n            }\r\n        ]\r\n    },\r\n    \"language\": \"EN\"\r\n}\r\n",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{url}}/api/payment/process",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "payment",
+                    "process"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Host",
+                  "value": "127.0.0.1:8000"
+                },
+                {
+                  "key": "Connection",
+                  "value": "close"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.4.28"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 01 Jan 2027 19:15:40 GMT"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"success\": true,\n  \"url\": \"https://merchant.geidea.net/payByLink/testpayment/vru-lzh-h61-7sk\"\n}"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "url",
+      "value": "http://127.0.0.1:8000"
+    }
+  ]
+}

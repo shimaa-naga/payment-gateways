@@ -38,7 +38,11 @@ class TapPaymentService extends BasePaymentService implements PaymentGatewayInte
         $chargeId = $request->input('tap_id');
         $response = $this->buildRequest('GET', "/v2/charges/{$chargeId}");
         $response_data = $response->getData(true);
-        Storage::put('tap_callback.json', json_encode($response_data));
+
+        Storage::put('tap_callback.json',json_encode([
+            'callback_response'=>$request->all(),
+            'capture_response'=>$response
+        ]));
         if ($response_data['success'] && $response_data['data']['status'] == 'CAPTURED') {
             //save order data and return true
             return true;

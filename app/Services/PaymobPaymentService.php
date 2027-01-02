@@ -69,4 +69,21 @@ class PaymobPaymentService extends BasePaymentService implements PaymentGatewayI
     }
 
 
+    // if want to integrate multiple payment gateway
+    protected function formatData(Request $request): array
+    {
+        return [
+            "amount_cents" => $request->get('amount') * 100,
+            "currency" => $request->get('currency'),
+            "api_source" => "INVOICE",
+            "integrations" => $this->integrations_id,
+            "shipping_data" => [
+                "first_name" => $request->get('first_name','test'),
+                "last_name" => $request->get('last_name','test'),
+                "phone_number" => $request->get('phone_number','01226717838'),
+                "email" => $request->get('email','test@test.com'),
+            ],
+        ];
+    }
+
 }

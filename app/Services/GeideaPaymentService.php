@@ -32,7 +32,7 @@ class GeideaPaymentService extends BasePaymentService implements PaymentGatewayI
             'extraChargesType'    => 'Amount',
             'invoiceDiscountType' => 'Amount',
             'callbackUrl'         => 'https://e9be-41-235-131-158.ngrok-free.app/api/payment/callback',
-        ]);
+        ]);//at production add real callbackUrl at geidea gateway settings
         $response = $this->buildRequest('POST', '/payment-intent/api/v1/direct/eInvoice', $data);
         //handel payment response data and return it
         if ($response->getData(true)['success']) {
